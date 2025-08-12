@@ -1,0 +1,40 @@
+
+body{
+    background-color: rgb(255, 138, 138);
+}
+
+.love {
+
+    font-size: 4rem;
+}
+
+
+.title {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.buttemGroup {
+margin-top: 5rem;
+}
+
+button {
+    position: absolute;
+    display: flex;
+    cursor: pointer;
+    margin: 0rem 5rem;
+    padding: 1rem 2rem;
+    border: none;
+    background-color: black;
+    color: white;
+
+}
+
+.btn-mau{
+    left: 150px;
+
+}
+
+.btn-nggak{
+    right: 135px;
+}
